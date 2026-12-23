@@ -14,7 +14,7 @@
     "test": "python -m unittest discover -s tests -p \"test_*.py\" && node --test tests/*.test.js"
   },
   "devDependencies": {
-    "vite": "^8.3.3"
+    "vite": "^8.3.7"
   },
   "engines": {
     "node": ">=24 <25"
